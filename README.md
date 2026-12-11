@@ -10,7 +10,7 @@ This project is an example showing how to create a custom web extension in Javas
 * Make our layout responsive
 * How to create a Calculator class to make our code shorter and cleaner
 
-<img src = "assets/screenshot.webp" width = "500" height = "210">
+<img src = "assets/screenshot.webp" width = "210" height = "500">
 
 ## How to use this project
 
